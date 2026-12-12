@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security - Database Charts &amp; Reports documentation</title>
+<meta name="description" content="How the app protects your data.">
+<link rel="icon" href="logo.png">
+<style>
+:root{--text:#172b4d;--subtle:#44546f;--muted:#626f86;--bg:#fff;--sunken:#f7f8f9;--border:#091e4224;--brand:#216e4e;--brand-strong:#164b35;--info:#effbe3;--warn:#fff7d6}
+@media (prefers-color-scheme: dark){:root{--text:#dee4ea;--subtle:#b6c2cf;--muted:#9fadbc;--bg:#1d2125;--sunken:#161a1d;--border:#a6c5e229;--brand:#7ee2b8;--brand-strong:#baf3db;--info:#1c3329;--warn:#332e1b}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Ubuntu,"Helvetica Neue",sans-serif}
+a{color:var(--brand)}a:hover{color:var(--brand-strong)}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:8px;background:var(--bg);padding:8px;z-index:2}
+header{border-bottom:1px solid var(--border);background:var(--bg)}
+.bar{max-width:1160px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:var(--text);font-size:18px}
+.logo svg{width:30px;height:30px;flex:none}
+.by{color:var(--muted);font-size:14px;margin-left:auto}
+.wrap{max-width:1160px;margin:0 auto;padding:24px 16px 64px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:40px}
+nav .grp{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:16px 10px 4px}
+nav .grp:first-child{margin-top:0}
+nav ul{list-style:none;margin:0;padding:0}
+nav .sticky{position:sticky;top:16px}
+nav li a{display:block;padding:5px 10px;border-radius:6px;text-decoration:none;color:var(--subtle);font-size:15px}
+nav li a[aria-current=page]{background:var(--info);color:var(--brand);font-weight:600}
+nav li a:hover{background:var(--sunken)}
+main{min-width:0;max-width:780px}
+h1{font-size:32px;line-height:1.2;margin:0 0 8px}h2{font-size:22px;margin:32px 0 8px}h3{font-size:18px;margin:24px 0 6px}
+.lead{font-size:18px;color:var(--subtle)}
+.note{background:var(--info);border-radius:8px;padding:12px 16px;margin:16px 0}
+.warn{background:var(--warn);border-radius:8px;padding:12px 16px;margin:16px 0}
+.meta{color:var(--muted);font-size:14px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--sunken)}
+code{background:var(--sunken);padding:1px 5px;border-radius:4px;font-size:14px}
+footer{border-top:1px solid var(--border);color:var(--muted);font-size:14px}
+footer .bar{flex-wrap:wrap}
+@media (max-width:860px){.wrap{grid-template-columns:1fr;gap:16px}nav .sticky{position:static}nav ul{display:flex;flex-wrap:wrap;gap:4px}nav li a{padding:4px 8px;font-size:14px}nav .grp{margin:8px 0 2px}}
+</style></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="bar"><a class="logo" href="index.html"><svg aria-hidden="true" viewBox="0 0 512 512"> <defs> <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"> <stop offset="0" stop-color="#123A35"/> <stop offset="1" stop-color="#0B2420"/> </linearGradient> <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"> <stop offset="0" stop-color="#7BD82E"/> <stop offset="1" stop-color="#B7F25A"/> </linearGradient> </defs> <rect width="512" height="512" rx="112" fill="url(#bg)"/> <g fill="#E8F5E0" opacity="0.92"> <rect x="92" y="150" width="132" height="34" rx="12"/> <rect x="92" y="208" width="132" height="34" rx="12" opacity="0.8"/> <rect x="92" y="266" width="132" height="34" rx="12" opacity="0.66"/> <rect x="92" y="324" width="132" height="34" rx="12" opacity="0.52"/> </g> <path d="M236 254 L270 254" stroke="#B7F25A" stroke-width="18" stroke-linecap="round"/> <path d="M258 232 L282 254 L258 276" fill="none" stroke="#B7F25A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/> <g fill="url(#bar)"> <rect x="306" y="266" width="34" height="92" rx="10"/> <rect x="352" y="208" width="34" height="150" rx="10"/> <rect x="398" y="150" width="34" height="208" rx="10"/> </g> <rect x="300" y="372" width="138" height="12" rx="6" fill="#E8F5E0" opacity="0.5"/> </svg><span>Database Charts &amp; Reports</span></a><span class="by">for Confluence, by LimeVibe Limited</span></div></header>
+<div class="wrap"><nav aria-label="Documentation"><div class="sticky"><div class="grp">Get started</div><ul><li><a href="index.html">Overview</a></li><li><a href="getting-started.html">Install and add a report</a></li><li><a href="databases.html">Choose a database</a></li><li><a href="templates.html">Templates</a></li></ul><div class="grp">Build reports</div><ul><li><a href="report-types.html">Report types</a></li><li><a href="fields.html">Fields and measures</a></li><li><a href="filters.html">Filters</a></li><li><a href="dates.html">Dates and time zones</a></li><li><a href="display.html">Display options</a></li></ul><div class="grp">Use reports</div><ul><li><a href="refresh.html">Refresh and caching</a></li><li><a href="drill-down-and-csv.html">Records behind a value and CSV</a></li><li><a href="permissions.html">Permissions</a></li><li><a href="limits.html">Large databases and limits</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li></ul><div class="grp">Account</div><ul><li><a href="licensing.html">Subscription and licensing</a></li><li><a href="uninstall.html">Uninstall and your data</a></li><li><a href="release-notes.html">Release notes</a></li><li><a href="support.html">Support</a></li></ul><div class="grp">Legal and trust</div><ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="data-retention.html">Data retention and deletion</a></li><li><a href="security.html" aria-current=page>Security</a></li><li><a href="terms.html">End user terms</a></li></ul></div></nav>
+<main id="main">
+<h1>Security</h1>
+<ul>
+<li><strong>Runs on Atlassian.</strong> The app uses only Atlassian-hosted Forge compute and storage. It has no external servers and makes no outbound connections outside your Atlassian site.</li>
+<li><strong>Read only, least privilege.</strong> It requests read access to databases, pages and users, search, and its own storage. It has no write access to Confluence.</li>
+<li><strong>Viewer permissions.</strong> Every read happens as the viewer, so Confluence enforces database and page permissions. There is no shared service account.</li>
+<li><strong>Checks on the server.</strong> Licence, identity and page access are checked in the app's backend for every request using Atlassian's signed context, never browser-supplied identities. Report settings are validated strictly on the server.</li>
+<li><strong>Per-viewer cache.</strong> Cached results are keyed to a single viewer and are only returned after that viewer's access is checked again.</li>
+<li><strong>Safe exports.</strong> CSV files neutralise spreadsheet formulas.</li>
+<li><strong>Redacted logging.</strong> Logs contain codes, counts and reference IDs, not database content or names.</li>
+<li><strong>No secrets.</strong> The app stores no credentials or tokens.</li>
+</ul>
+<p>Report a security concern privately to <a href="mailto:contact@limevibelimited.com">contact@limevibelimited.com</a> with "Security" in the subject.</p>
+</main></div>
+<footer><div class="bar"><span>&copy; 2026 LimeVibe Limited. Registered in England and Wales, company number 06872411.</span>
+<span style="margin-left:auto"><a href="support.html">Support</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></span></div></footer>
+</body></html>
